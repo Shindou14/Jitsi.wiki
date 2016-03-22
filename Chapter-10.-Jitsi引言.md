@@ -1,0 +1,3 @@
+Jitsi是一个允许人们进行视频和语音通话<sup><a href="#user-content-footnote2">2</a><sup>，共享桌面和交换文件和消息的应用。更重要的是它允许人们通过大量不同的的协议，从标准化的 XMPP（可扩展消息和状态协议）和 SIP（会话初始化协议）到专有的如雅虎和 Windows Live信使 (MSN)来做这些事情。它可以在微软视窗、苹果 Mac OSX、Linux，FreeBSD上运行。它大部分是用java编写的，但也包含部分用机器码编写的代码。在本章中，我们将会看到Jitsi 的基于 OSGi 的体系结构，看看它是如何实现和管理协议的，并回顾一下，我们能从构建这个软件中学到什么。<sup><a href="./脚注（footnotes）#user-content-f1">1</a></sup>
+
+<a name="footnote2">2.</a>test footnotes

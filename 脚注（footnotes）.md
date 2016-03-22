@@ -1,0 +1,1 @@
+<a name="f1">1.</a>想直接引用你看到的源码，从[http://jitsi.org/source](http://jitsi.org/source)下载。如果你使用的是Eclipse或者NetBeans，你可以访问[http://jitsi.org/eclipse](http://jitsi.org/eclipse)或者[http://jitsi.org/netbeans](http://jitsi.org/netbeans)获取关于如何配置他们的说明。
