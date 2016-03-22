@@ -9,3 +9,4 @@
 ####[10.5.1. 获取，流动和重发（Capture, Streaming, and Playback）]()
 ####[10.5.2. 多媒体数字信号解码器（Codecs）]()
 ####[10.5.3. 连接协议提供者（Connecting with the Protocol Providers）]()
+</details>
